@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://innobit.in/innobit-logo.png" width="220"/>
+  <img src="https://innobit.in/innobit_logo.webp" width="220"/>
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=24&center=true&vCenter=true&width=900&lines=INNOBIT+TECHNOLOGY;IT+Services+%7C+WordPress+%7C+Shopify;Custom+Software+Development;Cloud+%26+AI+Solutions" />
